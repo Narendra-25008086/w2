@@ -1,8 +1,11 @@
 # DIGITAL_IMAGE_PROCESSING_TECHNIQUES_WS2
 # YOLOv8 Real-Time Object Detection Using Webcam
-# NAME:KARNAM PAREESH NAIDU
-# REG.NO:212225230129
-# DATE:18-11-2026
+**Name:** NARENDRA KRISHNAN KS  
+**Register Number:** 212225240096
+
+
+**Date:** 13-12-2026
+
 ## 1. Project Description
 
 This project implements object detection using the YOLOv8 (You Only Look Once) deep learning model. It captures an image from a computer's webcam and detects objects present in the captured frame.
@@ -305,7 +308,8 @@ cap.release()
 5. Bounding boxes, object names, and confidence scores are displayed.
 6. The processed image appears in the Jupyter Notebook.
 # OUTPUT:
-![alt text](OUTPUT_BY_KARNAM_PAREESH_NAIDU.png)
+<img width="639" height="479" alt="image" src="https://github.com/user-attachments/assets/547cb3cb-5090-46b6-be2c-550156bfe5cb" />
+
 ## 8. Applications
 
 - Security and surveillance systems.
